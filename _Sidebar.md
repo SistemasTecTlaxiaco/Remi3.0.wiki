@@ -39,5 +39,5 @@
 
 * ## Cierre
 * ### [Conclusión](https://github.com/SistemasTecTlaxiaco/Remi3.0/wiki/Conclusión)
-* ### [Anexos (Acta de acuerdo de las reuniones)]()
+* ### [Anexos](https://github.com/SistemasTecTlaxiaco/Remi3.0/wiki/Anexos.)
 * ### [Acrónimos]()
