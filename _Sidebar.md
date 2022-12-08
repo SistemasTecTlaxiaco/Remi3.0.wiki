@@ -33,8 +33,8 @@
 
 * ## Metodología de desarrollo Ejecución
 > * ### Sprint 1
-> > * ### [Diseño]()
-> > * ### [Codificación]()
+> > * ### [Diseño](https://github.com/SistemasTecTlaxiaco/Remi3.0/wiki/Diseño)
+> > * ### [Codificación](https://github.com/SistemasTecTlaxiaco/Remi3.0/wiki/Codificación)
 > > * ### [Pruebas](https://github.com/SistemasTecTlaxiaco/Remi3.0/wiki/Pruebas)
 > * ### Sprint 2
 
