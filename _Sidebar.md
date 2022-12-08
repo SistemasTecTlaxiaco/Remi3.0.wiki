@@ -19,12 +19,12 @@
 * ### [Matriz de Rastreabilidad Objetivos/Requisitos](https://github.com/SistemasTecTlaxiaco/Remi3.0/wiki/Matriz-de-Rastreabilidad-de-Objetivos)
 
 * ## Planeación
-* ### [Estructura de desglose de proyecto EDT]()
-* ### [Plan de calidad]()
-* ### [Métricas con SonarCloud]()
-* ### [Test Case (Test Rail)]()
-* ### [Costos de desarrollo del proyecto]()
-* ### [Complejidad Ciclomática]()
+* ### [Estructura de desglose de proyecto EDT](https://github.com/SistemasTecTlaxiaco/Remi3.0/wiki/Estructura-de-Desglose-de-Proyecto-EDT)
+* ### [Plan de calidad](https://github.com/SistemasTecTlaxiaco/Remi3.0/wiki/Plan-de-Calidad)
+* ### [Métricas con SonarCloud](https://github.com/SistemasTecTlaxiaco/Remi3.0/wiki/Métricas-con-SonarCloud)
+* ### [Test Case (Test Rail)](https://github.com/SistemasTecTlaxiaco/Remi3.0/wiki/Test-Case)
+* ### [Costos de desarrollo del proyecto](https://github.com/SistemasTecTlaxiaco/Remi3.0/wiki/Costos-de-Desarrollo)
+* ### [Complejidad Ciclomática](https://github.com/SistemasTecTlaxiaco/Remi3.0/wiki/Complejidad-Ciclomática)
 
 * ## Producto DRA
 * ### [Diagrama de clases](https://github.com/SistemasTecTlaxiaco/Remi3.0/wiki/Diagrama-de-clases)
@@ -36,9 +36,8 @@
 > > * ### [Diseño](https://github.com/SistemasTecTlaxiaco/Remi3.0/wiki/Diseño)
 > > * ### [Codificación](https://github.com/SistemasTecTlaxiaco/Remi3.0/wiki/Codificación)
 > > * ### [Pruebas](https://github.com/SistemasTecTlaxiaco/Remi3.0/wiki/Pruebas)
-> * ### Sprint 2
 
 * ## Cierre
 * ### [Conclusión](https://github.com/SistemasTecTlaxiaco/Remi3.0/wiki/Conclusión)
-* ### [Anexos](https://github.com/SistemasTecTlaxiaco/Remi3.0/wiki/Anexos.)
-* ### [Acrónimos]()
+* ### [Anexos](https://github.com/SistemasTecTlaxiaco/Remi3.0/wiki/Anexos)
+* ### [Acrónimos](https://github.com/SistemasTecTlaxiaco/Remi3.0/wiki/Acrónimos)
