@@ -2,4 +2,4 @@ Al realizar el proyecto fue necesarios realizar un estudio para determinar la co
 
 ![Complejidad](https://github.com/SistemasTecTlaxiaco/Remi3.0/blob/main/img/Complejidad%20Ciclomatica.png)
 
-_Ilustración 2xx. Análisis en marcha._
+_Ilustración 36. Análisis en marcha._
